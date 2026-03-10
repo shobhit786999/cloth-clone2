@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MODA | Contemporary Fashion</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Nunito:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <p>✨ Free shipping on orders over $75 | Use code <strong>STYLE20</strong> for 20% off ✨</p>
+    </div>
+
+    <!-- Navigation -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <a href="#" class="logo">MODA</a>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#new" class="nav-link">New In</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#lookbook" class="nav-link">Lookbook</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button class="icon-btn" title="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" title="Wishlist">
+                    <i class="fas fa-heart"></i>
+                    <span class="icon-badge" id="wishlistCount">0</span>
+                </button>
+                <button class="icon-btn" title="Cart" id="cartBtn">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="icon-badge" id="cartCount">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <span class="logo">MODA</span>
+            <button class="close-menu" id="closeMenu"><i class="fas fa-times"></i></button>
+        </div>
+        <ul class="mobile-nav">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#new">New In</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+        <div class="mobile-footer">
+            <div class="mobile-social">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-pinterest-p"></i></a>
+            </div>
+        </div>
+    </div>
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+    <!-- Hero Section - NEW IMAGE -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80"
+                alt="Fashion Model">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content container">
+            <span class="hero-tag">Spring Collection 2024</span>
+            <h1>Embrace Your<br><span>Unique Style</span></h1>
+            <p>Discover curated pieces that celebrate individuality and modern elegance.</p>
+            <div class="hero-btns">
+                <a href="#shop" class="btn btn-primary">Shop Collection</a>
+                <a href="#lookbook" class="btn btn-text">View Lookbook <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee -->
+    <div class="marquee">
+        <div class="marquee-content">
+            <span>New Arrivals</span>
+            <span>★</span>
+            <span>Free Shipping</span>
+            <span>★</span>
+            <span>Sustainable Fashion</span>
+            <span>★</span>
+            <span>Premium Quality</span>
+            <span>★</span>
+            <span>New Arrivals</span>
+            <span>★</span>
+            <span>Free Shipping</span>
+            <span>★</span>
+            <span>Sustainable Fashion</span>
+            <span>★</span>
+            <span>Premium Quality</span>
+            <span>★</span>
+        </div>
+    </div>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="#" class="category-card large">
+                    <img src="https://images.unsplash.com/photo-1581044777550-4cfa60707c03?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Women">
+                    <div class="category-content">
+                        <span class="category-tag">Trending</span>
+                        <h3>Women's</h3>
+                        <span class="category-link">Explore Collection <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1550246140-5119ae4790b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Men">
+                    <div class="category-content">
+                        <h3>Men's</h3>
+                        <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+                <a href="#" class="category-card">
+                    <img src="https://images.unsplash.com/photo-1606760227091-3dd870d97f1d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Accessories">
+                    <div class="category-content">
+                        <h3>Accessories</h3>
+                        <span class="category-link">Explore <i class="fas fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section id="new" class="new-arrivals">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrapper">
+                    <span class="section-tag">Just Landed</span>
+                    <h2 class="section-title">New Arrivals</h2>
+                </div>
+                <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+            </div>
+
+            <div class="products-slider">
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge new">New</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" title="Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Floral Midi Dress" data-price="89">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-name">Floral Midi Dress</h3>
+                        <div class="product-price">$89.00</div>
+                        <div class="product-colors">
+                            <span class="color" style="background: #f5e6d3"></span>
+                            <span class="color" style="background: #d4a5a5"></span>
+                            <span class="color" style="background: #2c3e50"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1621184455862-c163dfb30e0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" title="Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Linen Blazer" data-price="129">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Outerwear</span>
+                        <h3 class="product-name">Linen Blazer</h3>
+                        <div class="product-price">$129.00</div>
+                        <div class="product-colors">
+                            <span class="color" style="background: #f5f5dc"></span>
+                            <span class="color" style="background: #8b7355"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge sale">-30%</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" title="Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Cotton Oxford Shirt" data-price="59">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Shirts</span>
+                        <h3 class="product-name">Cotton Oxford Shirt</h3>
+                        <div class="product-price">
+                            <span class="old-price">$85.00</span>
+                            $59.00
+                        </div>
+                        <div class="product-colors">
+                            <span class="color" style="background: #fff"></span>
+                            <span class="color" style="background: #87ceeb"></span>
+                            <span class="color" style="background: #ffc0cb"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584370848010-d7fe6bc767ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge new">New</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn" title="Wishlist"><i
+                                    class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view" title="Quick View"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Wide Leg Trousers" data-price="75">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bottoms</span>
+                        <h3 class="product-name">Wide Leg Trousers</h3>
+                        <div class="product-price">$75.00</div>
+                        <div class="product-colors">
+                            <span class="color" style="background: #2c3e50"></span>
+                            <span class="color" style="background: #d2b48c"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Banner -->
+    <section class="featured-banner">
+        <div class="banner-grid">
+            <div class="banner-item">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Summer Collection">
+                <div class="banner-content">
+                    <span class="banner-tag">Season's Best</span>
+                    <h3>Summer<br>Essentials</h3>
+                    <a href="#" class="btn btn-white">Shop Now</a>
+                </div>
+            </div>
+            <div class="banner-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="Accessories">
+                <div class="banner-content">
+                    <span class="banner-tag">Complete Your Look</span>
+                    <h3>Accessories<br>Collection</h3>
+                    <a href="#" class="btn btn-white">Discover</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop Section -->
+    <section id="shop" class="shop-section">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Curated For You</span>
+                <h2 class="section-title">Bestsellers</h2>
+                <p class="section-desc">Our most-loved pieces that customers can't stop buying</p>
+            </div>
+
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="tops">Tops</button>
+                <button class="filter-btn" data-filter="dresses">Dresses</button>
+                <button class="filter-btn" data-filter="bottoms">Bottoms</button>
+                <button class="filter-btn" data-filter="outerwear">Outerwear</button>
+            </div>
+
+            <div class="products-grid">
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge hot">Hot</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Wrap Dress" data-price="95">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-name">Wrap Dress</h3>
+                        <div class="product-price">$95.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1564257631407-4deb1f99d992?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Silk Camisole" data-price="65">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tops</span>
+                        <h3 class="product-name">Silk Camisole</h3>
+                        <div class="product-price">$65.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bottoms">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge sale">-20%</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="High Waist Jeans" data-price="79">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bottoms</span>
+                        <h3 class="product-name">High Waist Jeans</h3>
+                        <div class="product-price">
+                            <span class="old-price">$99.00</span>
+                            $79.00
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="outerwear">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1544022613-e87ca75a784a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge new">New</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Trench Coat" data-price="189">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Outerwear</span>
+                        <h3 class="product-name">Trench Coat</h3>
+                        <div class="product-price">$189.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="tops">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Striped Tee" data-price="35">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Tops</span>
+                        <h3 class="product-name">Striped Tee</h3>
+                        <div class="product-price">$35.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="dresses">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge hot">Hot</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Maxi Dress" data-price="115">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Dresses</span>
+                        <h3 class="product-name">Maxi Dress</h3>
+                        <div class="product-price">$115.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="outerwear">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Leather Jacket" data-price="225">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Outerwear</span>
+                        <h3 class="product-name">Leather Jacket</h3>
+                        <div class="product-price">$225.00</div>
+                    </div>
+                </div>
+
+                <div class="product-card" data-category="bottoms">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                            alt="Product">
+                        <span class="badge new">New</span>
+                        <div class="product-actions">
+                            <button class="action-btn wishlist-btn"><i class="far fa-heart"></i></button>
+                            <button class="action-btn quick-view"><i class="far fa-eye"></i></button>
+                        </div>
+                        <button class="add-to-cart-btn" data-name="Pleated Skirt" data-price="69">
+                            <i class="fas fa-plus"></i> Add to Cart
+                        </button>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Bottoms</span>
+                        <h3 class="product-name">Pleated Skirt</h3>
+                        <div class="product-price">$69.00</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section-footer">
+                <a href="#" class="btn btn-primary">Load More Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lookbook Section -->
+    <section id="lookbook" class="lookbook">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Get Inspired</span>
+                <h2 class="section-title">Lookbook</h2>
+            </div>
+
+            <div class="lookbook-grid">
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Look 1">
+                    <div class="lookbook-overlay">
+                        <span>Look 01</span>
+                        <h4>Casual Chic</h4>
+                        <a href="#" class="btn btn-white btn-sm">Shop Look</a>
+                    </div>
+                </div>
+                <div class="lookbook-item tall">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Look 2">
+                    <div class="lookbook-overlay">
+                        <span>Look 02</span>
+                        <h4>Street Style</h4>
+                        <a href="#" class="btn btn-white btn-sm">Shop Look</a>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1485968579169-a6d388e9afe7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Look 3">
+                    <div class="lookbook-overlay">
+                        <span>Look 03</span>
+                        <h4>Boho Vibes</h4>
+                        <a href="#" class="btn btn-white btn-sm">Shop Look</a>
+                    </div>
+                </div>
+                <div class="lookbook-item">
+                    <img src="https://images.unsplash.com/photo-1475180098004-ca77a66827be?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Look 4">
+                    <div class="lookbook-overlay">
+                        <span>Look 04</span>
+                        <h4>Minimalist</h4>
+                        <a href="#" class="btn btn-white btn-sm">Shop Look</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h4>Free Shipping</h4>
+                    <p>On orders over $75</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-undo-alt"></i>
+                    </div>
+                    <h4>Easy Returns</h4>
+                    <p>30-day return policy</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h4>Secure Checkout</h4>
+                    <p>100% protected payments</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4>Sustainable</h4>
+                    <p>Eco-friendly materials</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-wrapper">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                    alt="About Us">
+            </div>
+            <div class="about-content">
+                <span class="section-tag">Our Story</span>
+                <h2>Fashion With<br>Purpose</h2>
+                <p>Founded in 2015, MODA began with a simple mission: to create beautiful, sustainable fashion that
+                    empowers individuals to express their unique style.</p>
+                <p>We believe that fashion should be accessible, ethical, and timeless. Every piece in our collection is
+                    thoughtfully designed with quality materials that stand the test of time.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <span class="stat-number">50K+</span>
+                        <span class="stat-label">Happy Customers</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Sustainable</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Countries</span>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-primary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Customer Love</span>
+                <h2 class="section-title">What They Say</h2>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"The quality is incredible! I've never felt so confident in clothes. The fabrics are luxurious
+                        and the fit is perfect."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                            alt="Customer">
+                        <div>
+                            <h4>Emma Wilson</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p>"Fast shipping, beautiful packaging, and the clothes exceeded my expectations. MODA is now my
+                        go-to for fashion."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                            alt="Customer">
+                        <div>
+                            <h4>Sophie Chen</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                    <p>"Love that they focus on sustainability! The pieces are timeless and I feel good about my
+                        purchases."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                            alt="Customer">
+                        <div>
+                            <h4>Lisa Park</h4>
+                            <span>Verified Buyer</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <div class="newsletter-text">
+                    <h2>Join the MODA Family</h2>
+                    <p>Subscribe for exclusive offers, early access to new collections, and style inspiration.</p>
+                </div>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-dark">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="instagram">
+        <div class="section-header center">
+            <span class="section-tag">@modafashion</span>
+            <h2 class="section-title">Follow Us</h2>
+        </div>
+        <div class="instagram-grid">
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+            <a href="#" class="insta-item">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80"
+                    alt="Instagram">
+                <div class="insta-overlay"><i class="fab fa-instagram"></i></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-col">
+                    <h3 class="footer-logo">MODA</h3>
+                    <p>Contemporary fashion for the modern individual. Quality, style, and sustainability in every
+                        piece.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">New Arrivals</a></li>
+                        <li><a href="#">Bestsellers</a></li>
+                        <li><a href="#">Women</a></li>
+                        <li><a href="#">Men</a></li>
+                        <li><a href="#">Accessories</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Help</h4>
+                    <ul>
+                        <li><a href="#">FAQs</a></li>
+                        <li><a href="#">Shipping</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 MODA. All rights reserved.</p>
+                <div class="payment-icons">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-amex"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                    <i class="fab fa-apple-pay"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Toast -->
+    <div class="toast" id="toast">
+        <i class="fas fa-check-circle"></i>
+        <span id="toastMessage">Added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
